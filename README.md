@@ -1,6 +1,8 @@
 <p align="center">
 <img width="1000" height="550" alt="Untitled143_20261218210445" src="https://github.com/user-attachments/assets/6fab57f3-2e76-4b12-b957-bad80de56e9d" />
 
+<img width="200" height="250" align="right" alt="Untitled149_20261218222752" src="https://github.com/user-attachments/assets/9ab0f6dd-30d7-41ca-bd9c-1eb8faab1f29" />
+
 <img width="300" height="300" align="left" alt="Untitled144_20261218211231" src="https://github.com/user-attachments/assets/78c52f78-4abd-4521-8371-d1da49b08a8c" />
  
 <p align="center">
@@ -12,6 +14,15 @@
 <img width="300" height="300" align="right" alt="Untitled145_20261218211215" src="https://github.com/user-attachments/assets/2456c440-b0fb-4dde-bbc8-1fa34b6b8dba" />
         
 <img width="300" height="450" align="left" alt="Untitled147_20261218212141" src="https://github.com/user-attachments/assets/25a86cd8-53e1-47ba-94d7-764cedfea540" />
-        
+
+<p align="right">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=BYI%3A+Please+respect+the+personal+boundaries+I+have+set+regarding+you." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Do+not+bring+sensitive+topics+mid-conversation+without+a+quick+warning+beforehand." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Do+not+show+any+inappropriate+behaviour+around+me.+Doing+so+%3D+Blocked+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Thank+you+%E2%99%A1" alt="Typing SVG" /></a>
+
+ <img width="200" height="200" align="right" alt="Untitled150_20261218222624" src="https://github.com/user-attachments/assets/3b4dd15b-0c09-443a-b514-4e266b421c53" />
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&duration=800&pause=80&color=A85D82&width=435&lines=I+have+a+heart%2C;I+swear+I+do!;But+just+not+baby%E2%80%94;when+it+comes+to+you!;I+get+so+hungry%2C;when+you+say%3A+you+love+me!;And+you+know+what's+good+for+you.+%E2%99%A1" alt="Typing SVG" align="right" /></a>
 
+<img width="1000" height="400" alt="Untitled146_20261218211807" src="https://github.com/user-attachments/assets/493c837c-53cd-4547-8ad2-be6159c1b876" />
