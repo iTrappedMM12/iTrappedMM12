@@ -11,7 +11,7 @@
   <p align="center">
    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Mostly+AFK%2C+feel+free+to+interact+nonetheless!" alt="Typing SVG" /></a> 𓉸ྀི
 
-<img width="300" height="300" align="right" alt="Untitled145_20261218211215" src="https://github.com/user-attachments/assets/2456c440-b0fb-4dde-bbc8-1fa34b6b8dba" />
+<img width="250" height="250" align="right" alt="Untitled145_20261218211215" src="https://github.com/user-attachments/assets/2456c440-b0fb-4dde-bbc8-1fa34b6b8dba" />
 
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Heads+up%3A+I+can+be+a+bit+talkative.+Excuse+me+if+I+suddenly+drop+a+lot+of+information." alt="Typing SVG" /></a>
        
