@@ -19,7 +19,7 @@
 
 <p align="right">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=BYI%3A+Please+respect+the+personal+boundaries+I+have+set+regarding+you." alt="Typing SVG" /></a>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Do+not+bring+sensitive+topics+mid-conversation+without+a+quick+warning+beforehand." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Do+not+bring+up+sensitive+topics+mid-conversation+without+a+quick+warning+beforehand." alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Do+not+show+any+inappropriate+behaviour+around+me.+Doing+so+%3D+Blocked+" alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Thank+you+%E2%99%A1" alt="Typing SVG" /></a>
 
