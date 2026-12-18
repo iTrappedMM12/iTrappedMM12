@@ -28,6 +28,6 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&duration=800&pause=80&color=A85D82&width=435&lines=I+have+a+heart%2C;I+swear+I+do!;But+just+not+baby%E2%80%94;when+it+comes+to+you!;I+get+so+hungry%2C;when+you+say%3A+you+love+me!;And+you+know+what's+good+for+you.+%E2%99%A1" alt="Typing SVG" align="right" /></a>
 
-<img width="100" height="100" alt="Untitled152_20261218231814" src="https://github.com/user-attachments/assets/1615fcb4-dec8-4303-a3c2-9fc02537ef73" />
+<img width="100" height="100" alt="Untitled152_20261218232103" src="https://github.com/user-attachments/assets/9ced0afb-1e6a-4cf9-ae56-e985358f6ca2" />
 
 <img width="1000" height="400" alt="Untitled146_20261218211807" src="https://github.com/user-attachments/assets/493c837c-53cd-4547-8ad2-be6159c1b876" />
