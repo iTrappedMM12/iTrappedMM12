@@ -18,12 +18,10 @@
 <img width="200" height="330" align="left" alt="Untitled147_20261218212141" src="https://github.com/user-attachments/assets/25a86cd8-53e1-47ba-94d7-764cedfea540" />
 ཐི ྐ❤︎ ཋྀ
 
-<p align="center">
+<p align="right">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=BYI%3A+Please+respect+the+personal+boundaries+I+have+set+regarding+you." alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Do+not+bring+up+sensitive+topics+mid-conversation+without+a+quick+warning+beforehand." alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Do+not+show+any+inappropriate+behaviour+around+me.+Doing+so+%3D+Blocked+" alt="Typing SVG" /></a>
- 
- <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Thank+you+%E2%99%A1" alt="Typing SVG" /></a>
 
  <img width="200" height="200" align="right" alt="Untitled150_20261218222624" src="https://github.com/user-attachments/assets/3b4dd15b-0c09-443a-b514-4e266b421c53" />
