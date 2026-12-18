@@ -13,7 +13,7 @@
 
 <img width="300" height="300" align="right" alt="Untitled145_20261218211215" src="https://github.com/user-attachments/assets/2456c440-b0fb-4dde-bbc8-1fa34b6b8dba" />
 
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Heads+up%3A+I+can+be+a+bit+talkative.+Excuse+me+if+I+suddenly+drop+a+lot+of+information." alt="Typing SVG" /></a> ــــــــــــﮩ٨ـ
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Heads+up%3A+I+can+be+a+bit+talkative.+Excuse+me+if+I+suddenly+drop+a+lot+of+information." alt="Typing SVG" /></a>
        
 <img width="200" height="330" align="left" alt="Untitled147_20261218212141" src="https://github.com/user-attachments/assets/25a86cd8-53e1-47ba-94d7-764cedfea540" />
 ཐི ྐ❤︎ ཋྀ
