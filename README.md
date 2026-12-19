@@ -13,7 +13,7 @@
       <td>
 <div align="center">
   
-######   ${\textsf{\color{#A85D82}I\ go\ by\ Isaac}}$ ${\textsf{\color{#A85D82} ️I\ use\ any\ pronouns\ but\ they/them\ is\ preferred!}}$
+######   ${\textsf{\color{#A85D82}I\ go\ by\ Isaac}}$ ${\textsf{\color{#A85D82} ️I\ use\ any\ pronouns\ but\ they/them\ is\ preferred.}}$
 
 ###### ${\textsf{\color{#A85D82}Guilty\ Gear\ and\ Typology\ are\ the\ main\ things}}$ ${\textsf{\color{#A85D82}I'm\ interested\ in\ at\ the\ moment.}}$
         
