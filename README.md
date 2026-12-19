@@ -3,12 +3,12 @@
 
 <img width="400" height="400" align="left" alt="Untitled144_20261218211231" src="https://github.com/user-attachments/assets/78c52f78-4abd-4521-8371-d1da49b08a8c" />
  
-<p align="right">
+<p align="center">
 <br>  
   <table>
     <tr>
       <td>
-<div align="right">
+<div align="center">
   
 ######   ${\textsf{\color{#A85D82}I\ go\ by\ Isaac}}$ ${\textsf{\color{#A85D82} ️I\ use\ any\ pronouns\ but\ they/them\ is\ preferred.}}$
 
