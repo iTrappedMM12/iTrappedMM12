@@ -32,7 +32,7 @@
 </details>
 <details closed>
   
-  <summary> <img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/b155167a-db80-4809-a0c7-1166eea4731c" /> ${{\color{#A85D82} read\ me}}$ </summary> 
+  <summary> <img width="20" height="20" alt="Untitled154_20261219093439" src="https://github.com/user-attachments/assets/9d537f03-81f5-4d2d-a08c-4a0ca0010663" /> ${{\color{#A85D82} read\ me}}$ </summary> 
 
 ${{\color{#A85D82} I\ tend\ to\ keep\ my\ distance\ from\ people,\ so\ please\ tell\ me\ if\ that\ bothers\ you\ and\ I'll\ try\ my\ best\ to\ avoid\ doing\ that.}}$
 ${{\color{#A85D82} Also,\ communicate\ if\ I\ ever\ did\ or\ said\ anything\ that\ led\ you\ to\ becoming\ upset.\ I\ will\ immediately\ stop\ and\ apologize.}}$
@@ -44,7 +44,7 @@ ${{\color{#A85D82} Also,\ communicate\ if\ I\ ever\ did\ or\ said\ anything\ tha
 </details> 
 
 <details closed>
-  <summary> <img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/3a9168ae-3c48-4c51-8453-9bec2b6c1b7b" /> ${{\color{#A85D82} extra}}$ </summary>
+  <summary> <img width="20" height="20" alt="Untitled153_20261219093015" src="https://github.com/user-attachments/assets/5efb7418-234a-43d6-91ad-e5ef690abe15" /> ${{\color{#A85D82} extra}}$ </summary>
 
 ${{\color{#A85D82} I\ draw,\ write,\ animate,\ and\ I\ love\ researching\ about\ interesting\ topics.\ I\ have\ a\ lot\ of\ hobbies\ but\ these\ are\ just\ the\ ones\ I\ enjoy\ more\ than\ the\ rest.}}$
 
