@@ -5,8 +5,7 @@
 
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&duration=1000&pause=500&color=A85D82&width=435&lines=Don't+speak!;I+know+just+what+you're+saying.;So+please+stop+explaining.;Don't+tell+me+'cause+it+hurts." alt="Typing SVG" /></a>
- 
-<p align="center">
+ <p align="center">
 <br>  
   <table>
     <tr>
