@@ -7,7 +7,31 @@
 <img width="300" height="300" align="left" alt="Untitled144_20261218211231" src="https://github.com/user-attachments/assets/78c52f78-4abd-4521-8371-d1da49b08a8c" />
  
 <p align="center">
-𝄞⨾𓍢ִ໋ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=600&lines=Isaac+%E1%A5%AB%E1%AD%A1" alt="Typing SVG" align="center" /></a> ໒ྀི✙ ̫𓏻 <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=600&lines=They%2FAny" alt="Typing SVG" align="center" /> </a> <img width="100" height="130" align="right" alt="Untitled148_20261218212324" src="https://github.com/user-attachments/assets/2ca4c6e0-d269-4254-84ac-c2bbabb38f17" /> 𓊆ྀི❤︎𓊇ྀི
+
+<p align="center">
+
+<br>  
+  <table>
+    <tr>
+      <td>
+<div align="center">
+  
+######   ${\textsf{\color{#d1c1eb}I\ go\ by\ Isaac}}$ ${\textsf{\color{#d1c1eb} ️I\ use\ any\ pronouns\ but\ they/them\ is\ preferred!}}$
+
+###### ${\textsf{\color{#d1c1eb}I'm\ Filipino\ and\ Chinese}}$
+        
+######  ${\textsf{\color{#d1c1eb} ️You\ can\ talk\ to\ me\ anytime\ you\ want,}}$ ${\textsf{\color{#d1c1eb} the\ only\ problem\ is\ I'm\ mostly\ busy}}$ ${\textsf{\color{#d1c1eb} so\ I'm\ sorry\ if\ I\ don't\ respond}}$
+
+
+
+  </td>
+    </tr>
+  </table> 
+  
+   <div align="right">    
+𝄞⨾𓍢ִ໋
+ 
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=600&lines=Isaac+%E1%A5%AB%E1%AD%A1" alt="Typing SVG" align="center" /></a> ໒ྀི✙ ̫𓏻 <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=600&lines=They%2FAny" alt="Typing SVG" align="center" /> </a> <img width="100" height="130" align="right" alt="Untitled148_20261218212324" src="https://github.com/user-attachments/assets/2ca4c6e0-d269-4254-84ac-c2bbabb38f17" /> 𓊆ྀི❤︎𓊇ྀི
   
   <p align="center">
    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Mostly+AFK%2C+feel+free+to+interact+nonetheless!" alt="Typing SVG" /></a> 𓉸ྀི
