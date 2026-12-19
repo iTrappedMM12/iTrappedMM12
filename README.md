@@ -73,6 +73,8 @@ ${{\color{#A85D82} I\ draw,\ write,\ animate,\ and\ I\ love\ researching\ about\
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Do+not+show+any+inappropriate+behaviour+around+me.+Doing+so+%3D+Blocked+" alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Thank+you+%E2%99%A1" alt="Typing SVG" /></a>
 
+<img width="70" height="80" align="center" alt="Untitled155_20261219093818" src="https://github.com/user-attachments/assets/34e2496d-ea38-421e-b687-33207122c4ad" />
+
 </td>
     </tr>
   </table>
