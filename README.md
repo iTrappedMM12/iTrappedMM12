@@ -10,11 +10,11 @@
       <td>
 <div align="center">
   
-######   ${\textsf{\color{#A85D82}I\ go\ by\ Isaac}}$ ${\textsf{\color{#A85D82} ️I\ use\ any\ pronouns\ but\ they/them\ is\ preferred.}}$
+######   ${\color{#A85D82}I\ go\ by\ Isaac}}$ ${\textsf{\color{#A85D82} ️I\ use\ any\ pronouns\ but\ they/them\ is\ preferred.}}$
 
-###### ${\textsf{\color{#A85D82}Guilty\ Gear\ and\ Typology\ are\ the\ main\ things}}$ ${\textsf{\color{#A85D82}I'm\ interested\ in\ at\ the\ moment.}}$
+###### ${\color{#A85D82}Guilty\ Gear\ and\ Typology\ are\ the\ main\ things}}$ ${\color{#A85D82}I'm\ interested\ in\ at\ the\ moment.}}$
         
-######  ${\textsf{\color{#A85D82} ️I\ enjoy\ talking\ to\ people,\}}$ ${\textsf{\color{#A85D82} although\ I\ am\ a\ bit\ shy\ at\ first.}}$ ${\textsf{\color{#A85D82} I\ don't\ mean\ it\ impolitely.}}$
+######  ${\color{#A85D82} ️I\ enjoy\ talking\ to\ people,\}}$ ${\color{#A85D82} although\ I\ am\ a\ bit\ shy\ at\ first.}}$ ${\color{#A85D82} I\ don't\ mean\ it\ impolitely.}}$
 
 <p align="center">
  
