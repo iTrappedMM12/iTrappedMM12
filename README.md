@@ -3,6 +3,8 @@
 
 <img width="400" height="400" align="left" alt="Untitled144_20261218211231" src="https://github.com/user-attachments/assets/78c52f78-4abd-4521-8371-d1da49b08a8c" /> <img width="150" height="250" align="right" alt="Untitled157_20261219100320" src="https://github.com/user-attachments/assets/a1821dc5-50e1-425a-bb24-abf4f5d4de03" />
 
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&duration=1000&pause=500&color=A85D82&width=435&lines=Don't+speak!;I+know+just+what+you're+saying.;So+please+stop+explaining.;Don't+tell+me+'cause+it+hurts." alt="Typing SVG" /></a>
  
 <p align="center">
 <br>  
