@@ -57,7 +57,6 @@ ${{\color{#A85D82} I\ draw,\ write,\ animate,\ and\ I\ love\ researching\ about\
 
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Heads+up%3A+I+can+be+a+bit+talkative.+Excuse+me+if+I+suddenly+drop+a+lot+of+information." alt="Typing SVG" /></a>
        
-<img width="200" height="330" align="left" alt="Untitled147_20261218212141" src="https://github.com/user-attachments/assets/25a86cd8-53e1-47ba-94d7-764cedfea540" />
 ཐི ྐ❤︎ ཋྀ
 
 <p align="right">
@@ -66,6 +65,8 @@ ${{\color{#A85D82} I\ draw,\ write,\ animate,\ and\ I\ love\ researching\ about\
   <table>
     <tr>
       <td>
+
+<img width="200" height="330" align="left" alt="Untitled147_20261218212141" src="https://github.com/user-attachments/assets/25a86cd8-53e1-47ba-94d7-764cedfea540" />
 <div align="right">
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=BYI%3A+Please+respect+the+personal+boundaries+I+have+set+regarding+you." alt="Typing SVG" /></a>
