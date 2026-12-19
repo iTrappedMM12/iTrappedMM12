@@ -1,7 +1,7 @@
 <p align="center">
 <img width="1000" height="550" alt="Untitled143_20261218210445" src="https://github.com/user-attachments/assets/6fab57f3-2e76-4b12-b957-bad80de56e9d" />
 
-<img width="300" height="300" align="left" alt="Untitled144_20261218211231" src="https://github.com/user-attachments/assets/78c52f78-4abd-4521-8371-d1da49b08a8c" />
+<img width="400" height="400" align="left" alt="Untitled144_20261218211231" src="https://github.com/user-attachments/assets/78c52f78-4abd-4521-8371-d1da49b08a8c" />
  
 <p align="center">
 
