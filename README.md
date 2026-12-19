@@ -27,7 +27,28 @@
 𝄞⨾𓍢ִ໋
  
  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=600&lines=Isaac+%E1%A5%AB%E1%AD%A1" alt="Typing SVG" align="center" /></a> ໒ྀི✙ ̫𓏻 <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=600&lines=They%2FAny" alt="Typing SVG" align="center" /> </a> <img width="100" height="130" align="right" alt="Untitled148_20261218212324" src="https://github.com/user-attachments/assets/2ca4c6e0-d269-4254-84ac-c2bbabb38f17" /> 𓊆ྀི❤︎𓊇ྀི
+
+</details>
+<details closed>
   
+  <summary> <img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/b155167a-db80-4809-a0c7-1166eea4731c" /> ${{\color{#} read\ me}}$ </summary> 
+
+${{\color{#A85D82} I\ tend\ to\ keep\ my\ distance\ from\ people,\ so\ please\ tell\ me\ if\ that\ bothers\ you\ and\ I'll\ try\ my\ best\ to\ avoid\ doing\ that.}}$
+${{\color{#A85D82} Also,\ communicate\ if\ I\ ever\ did\ or\ said\ anything\ that\ led\ you\ to\ becoming\ upset.\ I\ will\ immediately\ stop\ and\ apologize.}}$
+
+</details>
+
+<div align="left">
+  
+</details> 
+
+<details closed>
+  <summary> <img width="20" height="20" alt="Image" src="https://github.com/user-attachments/assets/3a9168ae-3c48-4c51-8453-9bec2b6c1b7b" /> ${{\color{#A85D82} extra}}$ </summary>
+
+${{\color{#A85D82} I\ draw,\ write,\ animate,\ and\ I\ love\ researching\ about\ interesting\ topics.\ I\ have\ a\ lot\ of\ hobbies\ but\ these\ are\ just\ the\ ones\ I\ enjoy\ more\ than\ the\ rest.}}$
+
+</details>
+
   <p align="center">
    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Mostly+AFK%2C+feel+free+to+interact+nonetheless!" alt="Typing SVG" /></a> 𓉸ྀི
 
