@@ -17,7 +17,7 @@
         
 ######  ${\textsf{\color{#A85D82} ️I\ enjoy\ talking\ to\ people,\}}$ ${\textsf{\color{#A85D82} although\ I\ am\ a\ bit\ shy\ at\ first.}}$ ${\textsf{\color{#A85D82} I\ don't\ mean\ it\ impolitely.}}$
 
-<img width="70" height="70" align="right" alt="Untitled149_20261218222752" src="https://github.com/user-attachments/assets/9ab0f6dd-30d7-41ca-bd9c-1eb8faab1f29" />
+<img width="70" height="80" align="center" alt="Untitled149_20261218222752" src="https://github.com/user-attachments/assets/9ab0f6dd-30d7-41ca-bd9c-1eb8faab1f29" />
 
   </td>
     </tr>
