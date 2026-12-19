@@ -24,6 +24,8 @@
     </tr>
   </table> 
   
+<img width="100" height="50" align="left" alt="Untitled156_20261219094942" src="https://github.com/user-attachments/assets/fc315b68-3834-4db3-af15-a07f02020727" />
+  
    <div align="right">    
 𝄞⨾𓍢ִ໋
  
