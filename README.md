@@ -52,7 +52,7 @@ ${{\color{#A85D82} Also,\ communicate\ if\ I\ ever\ did\ or\ said\ anything\ tha
   <summary> <img width="20" height="20" alt="Untitled153_20261219093015" src="https://github.com/user-attachments/assets/5efb7418-234a-43d6-91ad-e5ef690abe15" /> ${{\color{#A85D82} extra}}$ </summary>
 
 ${{\color{#A85D82} I\ draw,\ write,\ animate,\ and\ I\ love\ researching\ about\ interesting\ topics.\ I\ have\ a\ lot\ of\ hobbies\ but\ these\ are\ just\ the\ ones\ I\ enjoy\ more\ than\ the\ rest.}}$
-${\textsf{\color{#A85D82}I'm\ Agender\ and\ Omnisexual.}}$
+${{\color{#A85D82} I'm\ Agender\ and\ Omnisexual.}}$
 
 </details>
 
