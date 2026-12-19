@@ -1,6 +1,3 @@
-<p align="center">
 I've decided I dislike my previous rework of my repository
-<p align="center">
-WIP again...
-  
-  [Send me something if you want ♡](https://icetrapped.straw.page/)
+
+WIP again...[send me something if you want ♡](https://icetrapped.straw.page/)
