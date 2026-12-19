@@ -4,7 +4,6 @@
 <img width="400" height="400" align="left" alt="Untitled144_20261218211231" src="https://github.com/user-attachments/assets/78c52f78-4abd-4521-8371-d1da49b08a8c" />
  
 <p align="center">
-
 <br>  
   <table>
     <tr>
