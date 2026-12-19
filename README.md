@@ -16,11 +16,11 @@
       <td>
 <div align="center">
   
-######   ${\textsf{\color{#d1c1eb}I\ go\ by\ Isaac}}$ ${\textsf{\color{#d1c1eb} ️I\ use\ any\ pronouns\ but\ they/them\ is\ preferred!}}$
+######   ${\textsf{\color{#A85D82}I\ go\ by\ Isaac}}$ ${\textsf{\color{#A85D82} ️I\ use\ any\ pronouns\ but\ they/them\ is\ preferred!}}$
 
-###### ${\textsf{\color{#d1c1eb}I'm\ Filipino\ and\ Chinese}}$
+###### ${\textsf{\color{#A85D82}Guilty\ Gear\ and\ Typology\ are\ the\ main\ things\ I'm\ interested\ in\ at\ the\ moment.}}$
         
-######  ${\textsf{\color{#d1c1eb} ️You\ can\ talk\ to\ me\ anytime\ you\ want,}}$ ${\textsf{\color{#d1c1eb} the\ only\ problem\ is\ I'm\ mostly\ busy}}$ ${\textsf{\color{#d1c1eb} so\ I'm\ sorry\ if\ I\ don't\ respond}}$
+######  ${\textsf{\color{#A85D82} ️I\ enjoy\ talking\ to\ people,\}}$ ${\textsf{\color{#A85D82} although\ I\ am\ a\ bit\ shy\ at\ first.}}$ ${\textsf{\color{#A85D82} I\ promise\ I\ don't\ mean\ it\ rudely}}$
 
 
 
