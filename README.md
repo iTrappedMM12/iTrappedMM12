@@ -17,7 +17,7 @@
 
 ###### ${\textsf{\color{#A85D82}Guilty\ Gear\ and\ Typology\ are\ the\ main\ things}}$ ${\textsf{\color{#A85D82}I'm\ interested\ in\ at\ the\ moment.}}$
         
-######  ${\textsf{\color{#A85D82} ️I\ enjoy\ talking\ to\ people,\}}$ ${\textsf{\color{#A85D82} although\ I\ am\ a\ bit\ shy\ at\ first.}}$ ${\textsf{\color{#A85D82} I\ promise\ I\ don't\ mean\ it\ rudely}}$
+######  ${\textsf{\color{#A85D82} ️I\ enjoy\ talking\ to\ people,\}}$ ${\textsf{\color{#A85D82} although\ I\ am\ a\ bit\ shy\ at\ first.}}$ ${\textsf{\color{#A85D82} I\ don't\ mean\ it\ impolitely.}}$
 
 
 
@@ -41,11 +41,22 @@
 ཐི ྐ❤︎ ཋྀ
 
 <p align="right">
+
+<br>  
+  <table>
+    <tr>
+      <td>
+<div align="right">
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=BYI%3A+Please+respect+the+personal+boundaries+I+have+set+regarding+you." alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Do+not+bring+up+sensitive+topics+mid-conversation+without+a+quick+warning+beforehand." alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Do+not+show+any+inappropriate+behaviour+around+me.+Doing+so+%3D+Blocked+" alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&color=A85D82&repeat=false&width=435&lines=Thank+you+%E2%99%A1" alt="Typing SVG" /></a>
 
+</td>
+    </tr>
+  </table>
+  
 <img width="200" height="200" align="right" alt="Untitled150_20261218233050" src="https://github.com/user-attachments/assets/3469827d-f893-4f2a-b795-44d6d8f00956" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Tangerine&duration=800&pause=80&color=A85D82&width=435&lines=I+have+a+heart%2C;I+swear+I+do!;But+just+not+baby%E2%80%94;when+it+comes+to+you!;I+get+so+hungry%2C;when+you+say%3A+you+love+me!;And+you+know+what's+good+for+you.+%E2%99%A1" alt="Typing SVG" align="right" /></a>
