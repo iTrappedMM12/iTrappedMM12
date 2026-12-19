@@ -1,13 +1,10 @@
 <p align="center">
- NOT built for mobile sorry
 <img width="1000" height="550" alt="Untitled143_20261218210445" src="https://github.com/user-attachments/assets/6fab57f3-2e76-4b12-b957-bad80de56e9d" />
 
 <img width="200" height="250" align="right" alt="Untitled149_20261218222752" src="https://github.com/user-attachments/assets/9ab0f6dd-30d7-41ca-bd9c-1eb8faab1f29" />
 
 <img width="300" height="300" align="left" alt="Untitled144_20261218211231" src="https://github.com/user-attachments/assets/78c52f78-4abd-4521-8371-d1da49b08a8c" />
  
-<p align="center">
-
 <p align="center">
 
 <br>  
@@ -18,7 +15,7 @@
   
 ######   ${\textsf{\color{#A85D82}I\ go\ by\ Isaac}}$ ${\textsf{\color{#A85D82} ️I\ use\ any\ pronouns\ but\ they/them\ is\ preferred!}}$
 
-###### ${\textsf{\color{#A85D82}Guilty\ Gear\ and\ Typology\ are\ the\ main\ things\ I'm\ interested\ in\ at\ the\ moment.}}$
+###### ${\textsf{\color{#A85D82}Guilty\ Gear\ and\ Typology\ are\ the\ main\ things}}$ ${\textsf{\color{#A85D82}I'm\ interested\ in\ at\ the\ moment.}}$
         
 ######  ${\textsf{\color{#A85D82} ️I\ enjoy\ talking\ to\ people,\}}$ ${\textsf{\color{#A85D82} although\ I\ am\ a\ bit\ shy\ at\ first.}}$ ${\textsf{\color{#A85D82} I\ promise\ I\ don't\ mean\ it\ rudely}}$
 
