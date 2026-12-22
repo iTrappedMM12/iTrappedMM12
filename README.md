@@ -5,6 +5,6 @@ I've decided I dislike my previous rework of my repository
 WIP again...
 
 <p align="center">
-<img width="350" height="350" alt="Untitled165_20261222181021" src="https://github.com/user-attachments/assets/cd866511-6ffd-4ae1-b218-4993eff65895" />
+<img width="300" height="300" alt="Untitled163_20261222181800" src="https://github.com/user-attachments/assets/2f5c4b48-4a18-447d-ad5c-331f329e26ff" />
 
 
